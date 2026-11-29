@@ -316,6 +316,7 @@ VM and LXC definitions, firewall settings and custom systemd units are refreshed
 - Duplicate shutdown runs are blocked with a lock file guard.
 - Shutdown aborts safely when host uptime is under 5 minutes (boot protection).
 - `pcg-boot-notify.service` can send boot notifications.
+- Hosts using DNS in a local guest need guest-startup ordering and readiness checks. See the [node02 deployment override](docs/deployments/node02-boot-notify/README.md). This host-specific override is installed separately from the standard installer.
 
 ### Backup results in the journal
 
